@@ -1,0 +1,51 @@
+Book_ID,Book_NAME,Author,EMAIL,PHONE_NUMBER,Book_published_DATE,JOB_ID,Price,MANAGER_ID,Number_of_page,,No. _of_ consumers
+198,The Power of your Subconscious Mind,Joseph Murphy,DOCONNEL,650.507.9833,21-Jun-07,SH_CLERK,120,124,121,,120000
+199,The Power of Habit,Charles Duhigg,DGRANT,650.507.9844,13-Jan-08,SH_CLERK,350,124,400,,34131
+200,Factfulness: Ten Reasons Were Wrong About the World,"Goswami, Jaideva	",JWHALEN,515.123.4444,17-Sep-03,AD_ASST,400,101,352,,600000
+201,"Everyone Has A Story	","Foreman, John	",MHARTSTE,515.123.5555,17-Feb-04,MK_MAN,97,100,144,,341222
+202,"The Perfect Us	","Hawking, Stephen	",PFAY,603.123.6666,17-Aug-05,MK_REP,600,201,136,,234345
+203,"Thinking, Fast and Slow","Dubner, Stephen	",SMAVRIS,515.123.7777,07-Jun-02,HR_REP,650,101,300,,23332
+204,"Fundamentals of Wavelets	","Said, Edward	",HBAER,515.123.8888,07-Jun-02,PR_REP,1000,101,232,,456
+205,"Data Smart	","Vapnik, Vladimir	",SHIGGINS,515.123.8080,07-Jun-02,AC_MGR,1200,101,452,,34421455
+206,"God Created the Integers	","Menon, V P	",WGIETZ,515.123.8181,07-Jun-02,AC_ACCOUNT,830,205,453,,20000302
+100,"Superfreakonomics	","Mlodinow, Leonard	",SKING,515.123.4567,17-Jun-03,AD_PRES,240,232,231,,2324
+101,"Orientalism	","Said, Edward	",NKOCHHAR,515.123.4568,21-Sep-05,AD_VP,170,100,121,,2323
+102,"Nature of Statistical Learning Theory, The	","Vapnik, Vladimir	",LDEHAAN,515.123.4569,13-Jan-01,AD_VP,170,100,567,,23124
+103,"Integration of the Indian States	","Menon, V P	",AHUNOLD,590.423.4567,03-Jan-06,IT_PROG,900,102,453,,246
+104,"Drunkard's Walk, The	","Mlodinow, Leonard	",BERNST,590.423.4568,21-May-07,IT_PROG,600,103,654,,5624
+105,"Image Processing & Mathematical Morphology	","Shih, Frank	",DAUSTIN,590.423.4569,25-Jun-05,IT_PROG,480,103,146,,35423
+106,"How to Think Like Sherlock Holmes	","Konnikova, Maria	",VPATABAL,590.423.4560,05-Feb-06,IT_PROG,480,103,123,,34335
+107,"Data Scientists at Work	","Sebastian Gutierrez	",DLORENTZ,590.423.5567,07-Feb-07,IT_PROG,232,103,123,,34354
+108,"Slaughterhouse Five	",Vonnegut,NGREENBE,515.124.4569,17-Aug-02,FI_MGR,120,101,489,,2333454
+109,"Birth of a Theorem	","Villani, Cedric	",DFAVIET,515.124.4169,16-Aug-02,FI_ACCOUNT,900,108,169,,345
+110,Structure & Interpretation of Computer Programs,"Sussman, Gerald	",JCHEN,515.124.4269,28-Sep-05,FI_ACCOUNT,820,108,654,,354524
+111,"Age of Wrath, The	","Eraly, Abraham	",ISCIARRA,515.124.4369,30-Sep-05,FI_ACCOUNT,770,108,146,,4665
+112,"Trial, The	","Kafka, Frank	",JMURMAN,515.124.4469,07-Mar-06,FI_ACCOUNT,780,108,464,,8986
+113,"Statistical Decision Theory'	","Pratt, John	",LPOPP,515.124.4567,07-Dec-07,FI_ACCOUNT,690,108,664,,356
+114,Den,"Nisbet, Robert	",DRAPHEAL,515.127.4561,07-Dec-02,PU_MAN,1100,100,78,,67
+115,"Data Mining Handbook	","Wells, H. G.	",AKHOO,515.127.4562,18-May-03,PU_CLERK,1232,114,655,,8646
+116,"New Machiavelli, The	","Heisenberg, Werner	",SBAIDA,515.127.4563,24-Dec-05,PU_CLERK,290,114,463,,6457
+117,"Physics & Philosophy	","Heisenberg, Werner	",STOBIAS,515.127.4564,24-Jul-05,PU_CLERK,280,114,89,,5365
+118,"Making Software	","Oram, Andy	",GHIMURO,515.127.4565,15-Nov-06,PU_CLERK,260,114,564,,56356
+119,"Analysis, Vol I	","Oram, Andy	",KCOLMENA,515.127.4566,10-Aug-07,PU_CLERK,250,114,456,,56532
+120,"Machine Learning for Hackers	","Tao, Terence	",MWEISS,650.123.1234,18-Jul-04,ST_MAN,800,100,465,,431344
+121,"Signal and the Noise, The	","Conway, Drew	",AFRIPP,650.123.2234,10-Apr-05,ST_MAN,121,100,483,,343535
+122,"Python for Data Analysis	","McKinney, Wes	",PKAUFLIN,650.123.3234,01-May-03,ST_MAN,790,100,454,,343441
+123,"Introduction to Algorithms	","Cormen, Thomas	",SVOLLMAN,650.123.4234,10-Oct-05,ST_MAN,650,100,123,,7874675
+124,"Beautiful and the Damned, The	","Deb, Siddhartha	",KMOURGOS,650.123.5234,16-Nov-07,ST_MAN,580,100,489,,44653
+125,"Outsider, The	","Camus, Albert	",JNAYER,650.124.1214,16-Jul-05,ST_CLERK,121,120,489,,34565
+126,"Complete Sherlock Holmes, The - Vol I	","Doyle, Arthur Conan	",IMIKKILI,650.124.1224,28-Sep-06,ST_CLERK,270,120,456,,346463566
+127,"Complete Sherlock Holmes, The - Vol II	","Doyle, Arthur Conan	",JLANDRY,650.124.1334,14-Jan-07,ST_CLERK,240,120,789,,46553536533
+128,"Wealth of Nations, The	","Smith, Adam	",SMARKLE,650.124.1434,08-Mar-08,ST_CLERK,220,120,894,,2000000
+129,"Pillars of the Earth, The	","Follett, Ken	",LBISSOT,650.124.5234,20-Aug-05,ST_CLERK,330,121,489,,345454
+130,"Mein Kampf	","Hitler, Adolf	",MATKINSO,650.124.6234,30-Oct-05,ST_CLERK,347,121,489,,4545422
+131,"Tao of Physics, The	","Capra, Fritjof	",JAMRLOW,650.124.7234,16-Feb-05,ST_CLERK,250,121,469,,4542454666
+132,"Surely You're Joking Mr Feynman	","Feynman, Richard	",TJOLSON,650.124.8234,10-Apr-07,ST_CLERK,1213,121,165,,454242
+133,"Farewell to Arms, A	","Hemingway, Ernest	",JMALLIN,650.127.1934,14-Jun-04,ST_CLERK,330,122,789,,224545466
+134,"Veteran, The	","Forsyth, Frederick	",MROGERS,650.127.1834,26-Aug-06,ST_CLERK,290,122,791,,744455233
+135,"False Impressions	","Archer, Jeffery	",KGEE,650.127.1734,12-Dec-07,ST_CLERK,240,122,784,,4545466
+136,"Last Lecture, The	","Pausch, Randy	",HPHILTAN,650.127.1634,06-Feb-08,ST_CLERK,121,122,854,,400
+137,"Return of the Primitive	","Rand, Ayn	",RLADWIG,650.121.1234,14-Jul-03,ST_CLERK,360,123,891,,456566
+138,"Jurassic Park	","Crichton, Michael	",SSTILES,650.121.2034,26-Oct-05,ST_CLERK,320,123,479,,454535
+139,"Russian Journal, A	","Steinbeck, John	",JSEO,650.121.2019,12-Feb-06,ST_CLERK,270,123,465,,5000066
+140,"Tales of Mystery and Imagination	","Poe, Edgar Allen	",JPATEL,650.121.1834,06-Apr-06,ST_CLERK,250,123,456,,5655
